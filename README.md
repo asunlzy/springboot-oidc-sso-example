@@ -18,7 +18,7 @@
 ## 本文将涵盖的核心技术点
 - OIDC 协议核心解析：深入理解 授权码模式 (Authorization Code Flow) 的交互时序与安全性。
 - 通用集成步骤：适用于 Keycloak, Okta, Auth0, AWS Cognito, Azure AD (Entra ID) 的标准配置流程。
-- 亿登 IDaaS实战演练：如何在控制台创建OIDC应用、获取 Client ID/Client Secret 并配置回调地址 (Redirect URI)。
+- 亿登 IDaaS 实战演练：如何在控制台创建OIDC应用、获取 Client ID/Client Secret 并配置回调地址 (Redirect URI)。
 - 代码示例与调试：提供完整的后端验证代码，助您快速打通 单点登录 闭环。
 无论您是需要为 AWS Cognito 做前期验证，还是正在寻找 Okta 的替代测试方案，本文都将为您提供一套高效、通用的 OIDC SSO 解决方案。
 
