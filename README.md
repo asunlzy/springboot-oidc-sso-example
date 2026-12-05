@@ -29,13 +29,7 @@
 ### 步骤 2：创建应用
 创建一个标准协议的 OIDC 应用
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/1.png" alt="亿登 IDaaS oauth2.0 创建应用" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS oauth2.0 创建应用](images/1.png)
 
 ## 步骤 3：修改配置
 
@@ -60,78 +54,36 @@ spring:
 
 参考下面2张图的标示，完成上面配置文件的修改。
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/2.png" alt="亿登 IDaaS OIDC协议 通用配置" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS OIDC协议 通用配置](images/2.png)
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/3.png" alt="亿登 IDaaS OIDC协议 协议端点" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS OIDC协议 协议端点](images/3.png)
 
 ### 步骤 4：在 idaas 中添加 sp 配置
 
 - 登录发起地址：是本地应用的访问地址。
 - 其它值根据您的实际情况填写。
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/4.png" alt="亿登 IDaaS OIDC协议 协议配置" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS OIDC协议 协议配置](images/4.png)
 
 - id_token字段映射（可选）
 - Redirect URI 白名单：是 IDaaS 认证完成后跳转回本地应用的地址，格式：{baseUrl}/login/oauth2/code/{registrationId}，本地调试请填写：http://localhost:8080/login/oauth2/code/yidengtech-idaas
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/5.png" alt="亿登 IDaaS OIDC协议 字段映射" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS OIDC协议 字段映射](images/5.png)
 
 ### 步骤 5：应用授权
 
 配置那些用户有权限登录此应用
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/6.png" alt="亿登 IDaaS OIDC协议 应用授权" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS OIDC协议 应用授权](images/6.png)
 
 ### 步骤 6：用户登录
 
 - 访问 `http://localhost:8080`，完成登录。
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/7.png" alt="亿登 IDaaS OIDC协议 登录IDaaS" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS OIDC协议 登录IDaaS](images/7.png)
 
 ### 步骤 7：登录成功
 
 - 用户登录成功后会跳转到原地址：`http://localhost:8080`
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/8.png" alt="亿登 IDaaS OIDC协议 登录成功" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS OIDC协议 登录成功](images/8.png)
